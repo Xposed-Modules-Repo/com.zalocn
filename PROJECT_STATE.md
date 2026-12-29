@@ -1,4 +1,14 @@
+## 📌 2026-12-29 · 发布 v3.0.45（双仓库 + 讯飞桥接配套）
 
+| 项 | 结果 |
+|---|---|
+| 主仓库 `guoxpeng/zalo-cn` | `main` 代码已同步（`4a44268`）+ README 修正（`bd20579`）；Release [`v3.0.45`](https://github.com/guoxpeng/zalo-cn/releases/tag/v3.0.45)，资产 `Zalo-CN-3.0.45.apk`（`607,216 B`，versionCode `78`） |
+| org 仓库 `Xposed-Modules-Repo/com.zalocn` | `main` 代码已同步（`21e62b5`）+ README 更新（`db1b416`）；Release tag **`78-3.0.45`**，资产 `Zalo-CN-3.0.45.apk` |
+| 配套桥接模块 | `com.eta.iflytekapi 1.0.15`（versionCode `16`，作用域仅 `com.iflytek.translateapp/0`） |
+| 本轮核心变更 | 适配 Zalo `26.12.02.r1`（`j84` / `w64` / `d0,s5`）；本地 SQLite 持久层防撤回（`v3.0.40`）；ACK 超时 `1200ms` / 超时不弹窗 / `ensureHostIfSelected` 严格门控；移除 `MessageHook` 600ms 轮询与冷启动全库 `selfCheck`；`ARCHIVE_POOL` 异步归档与 `WeakHashMap` 清理 |
+| 文档状态 | 双仓 `README.md` 与 `RELEASE_NOTES_v3.0.45.md` 均已同步至 `v3.0.45` |
+
+> 下方为早期发布记录归档。
 ---
 
 ## 📌 2026-11-27 · 发布 v3.0.9（双仓库 + CI 签名）
